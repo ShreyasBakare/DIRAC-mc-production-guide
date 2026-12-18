@@ -95,7 +95,7 @@ iLCDirac sources this automatically on the worker nodes — you don't need to se
 
 | Resource | URL |
 |---|---|
-| iLCDirac web portal | [dirac.cern.ch](https://dirac.cern.ch/DIRAC/) |
+| iLCDirac web portal | [voilcdiracwebapp2.cern.ch/DIRAC/](https://voilcdiracwebapp2.cern.ch/DIRAC/) |
 | FCC-ee event catalog | [fcc-physics-events.web.cern.ch](https://fcc-physics-events.web.cern.ch) |
 | FCC-config (generator cards) | [github.com/HEP-FCC/FCC-config](https://github.com/HEP-FCC/FCC-config) |
 | CLDConfig (full sim steering) | [github.com/key4hep/CLDConfig](https://github.com/key4hep/CLDConfig) |

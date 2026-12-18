@@ -6,7 +6,7 @@ After submitting, three places to track what's happening: the iLCDirac web porta
 
 ## Web portal
 
-The iLCDirac web portal at [dirac.cern.ch](https://dirac.cern.ch/DIRAC/) shows all transformations, their status, and job-level details.
+The iLCDirac web portal at [voilcdiracwebapp2.cern.ch/DIRAC/](https://voilcdiracwebapp2.cern.ch/DIRAC/) shows all transformations, their status, and job-level details.
 
 Log in with your CERN SSO credentials. Navigate to **Production Monitor** to see your transformations.
 

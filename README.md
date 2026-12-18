@@ -2,7 +2,7 @@
 
 Documentation for submitting Monte Carlo productions for FCC-ee using iLCDirac. Covers fast simulation (Delphes/IDEA) and full simulation (Geant4/CLD and IDEA), with a complete config reference and troubleshooting section.
 
-**Live site:** https://hep-fcc.github.io/mc-production-guide
+**Live site:** https://shreyasbakare.github.io/DIRAC-mc-production-guide
 
 ---
 

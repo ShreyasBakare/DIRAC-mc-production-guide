@@ -1,8 +1,8 @@
 site_name: FCC-ee MC Production Guide
 site_description: A complete guide to submitting Monte Carlo productions for FCC-ee using iLCDirac
 site_author: FCC-ee MC Contacts
-repo_url: https://github.com/HEP-FCC/mc-production-guide
-repo_name: HEP-FCC/mc-production-guide
+repo_url: https://github.com/ShreyasBakare/DIRAC-mc-production-guide
+repo_name: ShreyasBakare/DIRAC-mc-production-guide
 edit_uri: edit/main/docs/
 
 theme:
